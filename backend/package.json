@@ -1,0 +1,19 @@
+{
+  "name": "op-disc-backend",
+  "version": "1.0.2",
+  "private": true,
+  "description": "op-disc backend (Express + SQLite)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node src/server.js",
+    "seed": "node scripts/seed.js",
+    "reset:db": "node scripts/reset.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}
